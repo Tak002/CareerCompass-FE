@@ -2,7 +2,7 @@
 
 12월에 확정할 문서다. 지금은 2026-09-06 판이고 매월 말에 갱신한다. 마지막에 한 번에 쓰면 그때 가서 기억으로 복원해야 하고, 계획표([`schedule.md`](schedule.md))의 아홉 행마다 무엇이 실제로 있었는지가 이 문서의 뼈대다.
 
-역할별 실제 기여 절과 정일혁 몫의 남은 것은 2026-12-11 에 다시 세고 고쳤다([#496](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/496)). 그 밖의 절(진척도, 계획 대비 실적, 기능별 구현 범위)은 아직 9월 판 그대로여서 서버와 AI, 앱의 나머지 모듈에 대한 서술이 지금과 다르다. 그 절들은 통합 QA 라운드 뒤 [#283](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/283) 에서 다시 센다.
+역할별 실제 기여 절과 정일혁 몫의 남은 것은 2026-12-13 에 다시 세고 고쳤다([#496](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/496), [#519](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/519)). 그 밖의 절(진척도, 계획 대비 실적, 기능별 구현 범위)은 아직 9월 판 그대로여서 서버와 AI, 앱의 나머지 모듈에 대한 서술이 지금과 다르다. 그 절들은 통합 QA 라운드가 끝난 뒤 [#283](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/283) 에서 다시 센다.
 
 ## 한 줄
 
@@ -37,7 +37,7 @@
 다르게 재면 이렇다.
 
 - 기능이 실제로 도는지로 재면 0% 다. 명세서 F1~F4 중 사용자가 끝까지 쓸 수 있는 기능이 없다. 수집도 분석도 생성도 서버가 하는 일이고, 앱은 가짜 응답 위에서 검증된다. 시연을 요구받으면 이 숫자가 보이는 숫자다.
-- 앱 담당자 한 사람 몫으로 재면 90% 를 넘는다. `core`·`onboarding`·`feed`·`careercompass`·`platform` 은 구현이 끝났고, 그 담당의 열린 이슈는 전부 남을 기다리는 것이다. 2026-12-11 에 다시 세면 그 담당의 이슈는 186건이 닫히고 8건이 열려 있다. 열린 8건 중 4건은 서버가 배포된 날 구현해 병합했고, 나머지 4건은 통합 QA 라운드와 그 뒤에 오는 베타, 매뉴얼, 보고서 확정이다. 자세한 것은 아래 정일혁이 맡은 것에 있다.
+- 앱 담당자 한 사람 몫으로 재면 90% 를 넘는다. `core`·`onboarding`·`feed`·`careercompass`·`platform` 은 구현이 끝났고, 그 담당의 열린 이슈는 실서버 라운드에서 나온 보완과 라운드 뒤에 오는 일이다. 2026-12-13 에 다시 세면 그 담당의 이슈는 198건이 닫히고 10건이 열려 있다. 열린 10건 중 5건은 실서버 QA 1차 라운드에서 새로 나온 앱 보완이고, 나머지 5건은 통합 QA 라운드와 그 뒤에 오는 베타, 매뉴얼, 스토어 자산, 보고서 확정이다. 자세한 것은 아래 정일혁이 맡은 것에 있다.
 
 ## 기능별 구현 범위
 
@@ -63,12 +63,12 @@
 
 ## 역할별 실제 기여
 
-저장소 기록이다. 2026-12-11 기준이고, 커밋은 각 저장소 기본 브랜치의 것을 병합 커밋까지 센 값이다.
+저장소 기록이다. 2026-12-13 기준이고, 커밋은 각 저장소 기본 브랜치의 것을 병합 커밋까지 센 값이다. 이 절을 고친 변경 자체는 세지 않았다.
 
 | 저장소 | 커밋 | 병합된 PR | 이슈 | 커밋 작성자 |
 |---|---|---|---|---|
-| CareerCompass-FE | 671 | 213 | 244 닫힘 / 20 열림 | 정일혁 483, 이준혁 120, 봇 68 |
-| CareerCompass-BE | 26 | 4 | 0 닫힘 / 66 열림 | 조영탁 23, 정일혁 3 (문서) |
+| CareerCompass-FE | 710 | 225 | 257 닫힘 / 21 열림 | 정일혁 520, 이준혁 120, 봇 70 |
+| CareerCompass-BE | 26 | 4 | 0 닫힘 / 67 열림 | 조영탁 23, 정일혁 3 (문서) |
 | CareerCompass-AI | 87 | 36 | 31 닫힘 / 4 열림 | 서성덕 86, 정일혁 1 (문서) |
 
 9월 판에는 세 저장소의 커밋이 전부 정일혁의 것이라고 적었다. 그 뒤로 달라졌다. 서버는 조영탁이 11월에 전체 구현을 한 PR 로 올리고 12월 10일에 배포했으며, AI 는 서성덕이 PR 36개로 쌓았고, 앱의 `editor`·`profile`·`foryou` 는 이준혁이 구현했다. 서버 저장소의 이슈가 한 건도 닫히지 않은 것은 구현이 없어서가 아니라 이슈를 닫지 않아서다.
@@ -77,10 +77,10 @@
 
 | 사람 | 담당 모듈 | 병합된 PR | 닫힌 이슈 | 열린 이슈 |
 |---|---|---|---|---|
-| 정일혁 | `core`·`onboarding`·`feed`·`careercompass`·`platform` | 181 | 186 | 8 |
+| 정일혁 | `core`·`onboarding`·`feed`·`careercompass`·`platform` | 193 | 198 | 10 |
 | 이준혁 | `editor`·`profile`·`foryou`·`notification` | 29 | 32 | 11 |
 
-나머지 PR 3개는 의존성 봇의 것이고, 닫힌 이슈 26건과 열린 이슈 1건은 담당자가 없다. 담당 지도의 정본은 `.github/scripts/reconcile-issue-metadata.mjs` 의 `ASSIGNEE_BY_MODULE` 이고, 이슈 담당자도 그것으로 자동 배정된다.
+나머지 PR 3개는 의존성 봇의 것이고, 닫힌 이슈 27건은 담당자가 없다. 담당 지도의 정본은 `.github/scripts/reconcile-issue-metadata.mjs` 의 `ASSIGNEE_BY_MODULE` 이고, 이슈 담당자도 그것으로 자동 배정된다.
 
 ### 정일혁이 맡은 것
 
@@ -93,10 +93,10 @@
 | `feed` | 게시판 등록·감지·수정, 공고 피드와 필터·정렬, 공고 상세와 원문, 적합도 4축 표시, 오프라인·엣지 상태 | 81개, 테스트 61개 |
 | `careercompass` | 앱 셸. 세션과 온보딩 완료 여부로 시작 화면을 정하는 내비게이션과 하단 탭 | 17개, 테스트 13개 |
 | `platform` | Gradle 28개 모듈 골격과 빌드 규약, GitHub Actions 파이프라인, 저장소 규칙(konsist), 서명 키와 Firebase 배포 자격, 스토어 자산과 릴리스 문서 | 워크플로 34개, CI 스크립트 98개, 빌드 규약 코틀린 23개 |
-| 문서 | 정본 판정(`docs/spec/canon.md`)과 화면·계약 명세, QA 대본, 사용자 매뉴얼, 일정과 이 보고서 | `docs/` 의 문서 39개 |
+| 문서 | 정본 판정(`docs/spec/canon.md`)과 화면·계약 명세, QA 대본, 사용자 매뉴얼, 일정과 이 보고서 | `docs/` 의 문서 40개 |
 | 서버·AI 저장소 | 초기 문서와 이슈 분할. 서버 이슈 M0~M9, AI 이슈 A0~A6 을 나눠 담당자에게 배정했다 | BE 커밋 3, AI 커밋 1 |
 
-커밋을 모듈별로 나누면(병합 커밋 제외, 제목의 scope 기준) `platform` 45, `core` 44, `feed` 40, `onboarding` 39, `careercompass` 26 이다. 대부분이 8월과 9월에 들어갔다. 그 뒤로는 앱 쪽에 남은 일이 서버를 기다리는 것뿐이었다.
+커밋을 모듈별로 나누면(병합 커밋 제외, 제목의 scope 기준) `core` 53, `platform` 49, `feed` 43, `onboarding` 39, `careercompass` 26 이다. 대부분이 8월과 9월에 들어갔다. 그 뒤로 서버가 배포될 때까지는 앱 쪽에 남은 일이 서버를 기다리는 것뿐이었다.
 
 서버가 배포된 뒤 한 일은 이렇다. 2026-12-11 에 서버 주소를 받아 실서버에 로그인하고 인증·프로필·공고 조회·오류 응답을 호출해 계약을 대조했다. 그날 서버를 기다리던 이슈 네 건을 구현했고 PR 네 개가 모두 병합됐다.
 
@@ -107,7 +107,17 @@
 | [#79](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/79) | 토큰 재발급의 일시 실패를 대기자와 공유 | [#491](https://github.com/Team-CareerCompass/CareerCompass-FE/pull/491) (병합) |
 | [#159](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/159) | 공고 검색어·마감일을 서버 필터로 전환 | [#494](https://github.com/Team-CareerCompass/CareerCompass-FE/pull/494) (병합) |
 
-정일혁 몫으로 남은 것은 네 건이고 순서가 정해져 있다. 통합 QA 라운드([#265](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/265))를 돌아야 베타([#266](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/266))를 열 수 있고, 그 둘의 수치가 나와야 이 보고서를 확정한다([#283](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/283)). 사용자 매뉴얼([#268](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/268))은 For You 와 알림 화면이 붙은 뒤에, 스크린샷과 개인정보처리방침([#274](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/274))은 서버의 개인정보 처리 결정 뒤에 쓴다.
+같은 날 실서버 QA 1차 라운드를 돌았다([`server-round-2026-12-11.md`](../qa/server-round-2026-12-11.md)). 대본의 11개 절 전부에서 앱이 보내는 요청을 그대로 실서버에 보내 응답을 대조했고, 계약은 11개 절이 모두 통과했다. 화면은 에뮬레이터에서 로그인부터 온보딩 네 단계, 게시판 등록, 피드, 공고 상세, 원문 보기까지 봤고 10개 절이 통과, 수집 대기 1개 절이 실패했다. 실패와 라운드에서 드러난 결함 둘은 그날 고쳤다.
+
+| 이슈 | 내용 | PR |
+|---|---|---|
+| [#510](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/510) | 빈 피드에서 당겨서 새로고침이 되지 않던 것 | [#513](https://github.com/Team-CareerCompass/CareerCompass-FE/pull/513) (병합) |
+| [#509](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/509) | 게시판을 등록한 뒤 내 게시판 화면으로 갈 입구가 없던 것 | [#514](https://github.com/Team-CareerCompass/CareerCompass-FE/pull/514) (병합) |
+| [#517](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/517) | 로그인 직후 피드 인사말에 이름이 없던 것 | [#518](https://github.com/Team-CareerCompass/CareerCompass-FE/pull/518) (병합) |
+
+라운드 기록은 PR [#506](https://github.com/Team-CareerCompass/CareerCompass-FE/pull/506)·[#508](https://github.com/Team-CareerCompass/CareerCompass-FE/pull/508)·[#512](https://github.com/Team-CareerCompass/CareerCompass-FE/pull/512)·[#515](https://github.com/Team-CareerCompass/CareerCompass-FE/pull/515) 로 남겼다. 계약 드리프트는 열두 줄이고 앱이 깨지는 줄은 없다. 드리프트와 대본 밖 발견에서 앱이 손볼 것은 이슈 다섯 건으로 냈다. 라운드는 끝까지 돌지 못했다. 실기기와 카카오 로그인, 서버가 무대를 세워 줘야 보이는 상태가 남아 [#265](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/265) 는 열려 있다.
+
+정일혁 몫으로 남은 것은 열 건이다. 다섯 건은 1차 라운드에서 나온 앱 보완이고 선행이 없어 바로 할 수 있다. 서버의 적합도 등급 값 `normal` 읽기([#500](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/500)), 점수 없는 사유를 서버 필드로 가르기([#501](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/501)), 과거 지원서의 파일 이름·형식·추출 상태 읽기([#502](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/502)), 학교·직무 목록을 서버에서 받기([#503](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/503)), 지원 자격의 전공 조건 보여 주기([#504](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/504))다. 나머지 다섯 건은 순서가 정해져 있다. 통합 QA 라운드([#265](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/265))를 끝내야 베타([#266](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/266))를 열 수 있고, 그 둘의 수치가 나와야 이 보고서를 확정한다([#283](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/283)). 사용자 매뉴얼([#268](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/268))은 For You 와 알림 화면이 붙은 뒤에, 스크린샷과 개인정보처리방침([#274](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/274))은 서버의 개인정보 처리 결정 뒤에 쓴다.
 
 ## 남은 것과 그 이유
 
@@ -115,15 +125,15 @@
 
 | 남은 것 | 왜 아직인가 |
 |---|---|
-| 앱과 서버 연동 | 서버가 2026-12-10 에 배포됐고 12-11 에 주소를 받았다. dev·prod BASE_URL 분리([#286](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/286))는 끝나 있어서 debug 빌드는 주소 한 줄로 붙는다. 실서버에서 인증·프로필·공고 조회·오류 응답의 계약은 대조했다. 화면을 처음부터 끝까지 도는 것은 [#265](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/265) 의 라운드가 남았다 |
-| 통합 테스트 | 이제 돌 수 있다. 라운드 대본과 드리프트 기록 양식([#287](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/287))은 써 두었고, 서버에 구글 클라이언트 ID 가 들어가면 구글 로그인부터 대본대로 돈다. 아직 돌지 않았다 |
+| 앱과 서버 연동 | 서버가 2026-12-10 에 배포됐고 12-11 에 주소를 받았다. dev·prod BASE_URL 분리([#286](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/286))는 끝나 있어서 debug 빌드는 주소 한 줄로 붙는다. 실서버 QA 1차 라운드에서 11개 절의 계약을 대조했고, 에뮬레이터로 로그인부터 원문 보기까지 화면을 봤다. 실기기와 카카오 로그인, 서버 무대가 필요한 상태는 [#265](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/265) 의 다음 라운드에 남았다 |
+| 통합 테스트 | 1차 라운드를 2026-12-11 에 돌았다. 라운드 대본과 드리프트 기록 양식([#287](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/287))대로 계약 11개 절이 통과했고 화면은 10개 절 통과, 1개 절 실패였다. 실패 한 건과 라운드에서 드러난 결함 둘은 그날 고쳤다([#509](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/509)·[#510](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/510)·[#517](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/517)). 끝까지 돈 것은 아니다. 실기기, 카카오 로그인, 감지 실패와 에러 코드처럼 서버가 무대를 세워야 보이는 줄이 남아 [#265](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/265) 가 열려 있다 |
 | 앱의 네 모듈 | 담당 미착수. 이준혁 담당 이슈 24건([#174](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/174)~[#197](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/197))이 열려 있다 |
 | 베타 테스트 | 선행 대기. 앱이 실서버에 붙어야 열 수 있고, [#266](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/266) 이 [#265](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/265) 를 blocked_by 로 걸고 있다. 운영 규칙과 관찰형 태스크 대본([#288](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/288))은 지금 쓸 수 있으므로 우리가 미룬 몫이다 |
 | 스토어 등록 | 선행 대기와 우리가 미룬 것이 섞여 있다. 스크린샷은 남은 화면([#185](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/185)), 개인정보처리방침은 서버의 LLM 전송 범위 결정([BE #48](https://github.com/Team-CareerCompass/CareerCompass-BE/issues/48)) 뒤다([#274](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/274) 가 둘을 blocked_by 로 걸고 있다). 게시처와 절차([#290](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/290)), Play Console 계정과 앱 등록([#292](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/292)), 문의 이메일([#293](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/293))은 우리가 미룬 몫이다 |
 
 ## 아직 못 적는 것
 
-검증 수치가 비어 있다. 통합 QA 라운드([#265](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/265))와 베타 테스트([#266](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/266))가 돌아야 나온다. 그 둘이 끝나면 이 절에 참가자 수, 발견 건수, 그중 고친 것, 남긴 것을 적는다.
+검증 수치가 비어 있다. 통합 QA 라운드([#265](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/265))가 끝나고 베타 테스트([#266](https://github.com/Team-CareerCompass/CareerCompass-FE/issues/266))가 돌아야 나온다. 1차 라운드의 결과는 위 정일혁이 맡은 것과 [`server-round-2026-12-11.md`](../qa/server-round-2026-12-11.md) 에 있다. 그 둘이 끝나면 이 절에 참가자 수, 발견 건수, 그중 고친 것, 남긴 것을 적는다.
 
 ## 갱신
 
